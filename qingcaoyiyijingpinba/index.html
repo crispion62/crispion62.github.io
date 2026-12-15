@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草一一精品_青草衣衣精品_精选女装臻品</title>
+<meta name="description" content="青草一一精品专注高品质女装，提供青草衣衣精品系列针织、外套与通勤套装，原创设计、精选面料，打造舒适有型的日常穿搭体验。">
+<meta name="keywords" content="青草一一精品,青草衣衣精品,精选女装,原创设计">
+<meta name="theme-color" content="#2f5d50">
+<link rel="canonical" href="https://www.qingcaoyiyi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "青草一一精品",
+  "alternateName": "青草衣衣精品",
+  "description": "青草一一精品专注高品质女装，提供青草衣衣精品系列针织、外套与通勤套装。",
+  "url": "https://www.qingcaoyiyi.example/",
+  "logo": "https://www.qingcaoyiyi.example/logo.png",
+  "slogan": "把草木的清新，穿进每一天",
+  "foundingDate": "2016",
+  "sameAs": ["https://weibo.com/qingcaoyiyi", "https://www.xiaohongshu.com/qingcaoyiyi"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d50;
+  --brand-2:#3f7a68;
+  --brand-soft:#dcebe4;
+  --accent:#c98b5a;
+  --ink:#1d2b27;
+  --muted:#5b6b66;
+  --line:#dbe6e1;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,74,63,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h2{font-size:1.6rem;margin:0 0 .6rem}
+h3{font-size:1.15rem;margin:1.2rem 0 .4rem}
+p{margin:.6rem 0}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.5rem .9rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+.nav ul a{color:var(--ink);font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav ul a:hover,.nav ul a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav ul a.active{color:var(--brand);border-bottom-color:var(--brand)}
+.burger{
+  display:none;background:var(--brand);border:0;color:#fff;border-radius:10px;
+  padding:.55rem .8rem;font-size:1rem;cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% 0%, rgba(63,122,104,.18), transparent 65%),
+    linear-gradient(160deg,#eaf3ee 0%, #f4f8f6 70%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.06em;
+}
+.hero h1{font-size:2.35rem;margin:.8rem 0 .6rem}
+.hero .lead{color:var(--muted);font-size:1.05rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,80,.25)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-soft)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.stats div{min-width:96px}
+.stats strong{display:block;font-size:1.4rem;color:var(--brand)}
+.stats span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.6rem}
+.section-head p{color:var(--muted)}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 4px 14px rgba(31,74,63,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card h3{margin-top:0}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;margin-bottom:.9rem}
+.card p{color:var(--muted);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.78rem;color:var(--brand);background:var(--brand-soft);
+  padding:.15rem .6rem;border-radius:999px;margin:.2rem .3rem .2rem 0;
+}
+
+/* filter toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.result-count{font-size:.88rem;color:var(--muted)}
+.empty{
+  display:none;padding:1.6rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+.empty.show{display:block}
+
+/* like / fav buttons */
+.mini-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:all .18s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.mini:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* story */
+.story{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.timeline{list-style:none;padding:0;margin:1rem 0 0}
+.timeline li{padding-left:1.1rem;border-left:2px solid var(--brand-soft);margin-bottom:1rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-6px;top:.55rem;width:10px;height:10px;
+  border-radius:50%;background:var(--accent);
+}
+.timeline strong{color:var(--brand)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbf9}
+.faq-q .sign{color:var(--brand);font-weight:700;transition:transform .2s ease}
+.faq-item[open] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.95rem}
+
+/* subscribe / cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%, var(--brand-2) 100%);
+  color:#fff;border-radius:var(--radius);padding:2.2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88)}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-top:1.1rem}
+.cta input{
+  flex:1 1 240px;max-width:340px;padding:.7rem 1rem;border-radius:999px;border:0;
+  font-size:.95rem;
+}
+.cta input:focus{outline:3px solid rgba(255,255,255,.6)}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:#eef6f1}
+.msg{margin-top:.9rem;font-size:.9rem;min-height:1.2rem}
+
+/* footer */
+footer.site{background:#1f3a33;color:#cfe0d9;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site h4{color:#fff;margin:.2rem 0 .7rem;font-size:1rem}
+footer.site a{color:#cfe0d9}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin:.35rem 0;font-size:.9rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9fb8b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:84px;transform:translate(-50%,16px);
+  background:rgba(31,58,51,.95);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-bg{
+  position:fixed;inset:0;background:rgba(20,38,33,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:80;
+}
+.modal-bg.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal .close{
+  background:var(--brand-soft);color:var(--brand);border:0;border-radius:999px;
+  padding:.4rem 1rem;cursor:pointer;font-weight:600;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .gap-l{display:block}
+  .hero-grid{grid-template-columns:1fr;}
+  .story-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:2rem}
+}
+@media (max-width:768px){
+  .nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 0;box-shadow:var(--shadow);
+  }
+  .nav ul.open{display:flex}
+  .nav ul li{padding:.15rem 1.2rem}
+  .nav ul a{display:block;padding:.7rem 0;border-bottom:0}
+  .burger{display:block}
+  .g3,.g2{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  h2{font-size:1.35rem}
+  section{padding:2.3rem 0}
+  .hero{padding:2.2rem 0}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>青草一一精品</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navList" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav aria-label="页内导航">
+      <ul id="navList">
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#series">臻品系列</a></li>
+        <li><a href="#story">工艺故事</a></li>
+        <li><a href="#notes">穿搭笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系定制</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="brand">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">青草衣衣精品 · 原创女装品牌</span>
+        <h1>青草一一精品：把草木的清新，穿进每一天</h1>
+        <p class="lead">青草一一精品是一个专注女性日常穿着体验的原创服装品牌。我们相信一件好衣服不必喧哗，它只需要在肩线、袖口和面料之间安静地贴合身体。青草衣衣精品系列沿用同一套打版标准与缝制工法，从针织到通勤套装，都保持一致的舒适尺度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览臻品系列</a>
+          <a class="btn btn-ghost" href="#story">了解工艺故事</a>
+        </div>
+        <div class="stats">
+          <div><strong>9 年</strong><span>品牌打磨时间</span></div>
+          <div><strong>120+</strong><span>在售基础款色系</span></div>
+          <div><strong>28 家</strong><span>合作面料工坊</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="青草一一精品女装门店陈列，模特身着浅绿色针织上衣展示青草衣衣精品系列" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="container">
+      <div class="section-head">
+        <h2>青草衣衣精品：四大主推系列</h2>
+        <p>围绕通勤、周末、旅行与换季四种生活场景，青草一一精品把版型逻辑拆分成清晰的四个方向。每一个系列都经过三轮试穿修正，再进入小批量生产，力求让衣服在真实的生活里好穿、耐穿、好搭配。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="系列标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="针织" aria-pressed="false">针织</button>
+          <button class="chip" data-tag="外套" aria-pressed="false">外套</button>
+          <button class="chip" data-tag="通勤" aria-pressed="false">通勤</button>
+          <button class="chip" data-tag="周末" aria-pressed="false">周末</button>
+        </div>
+        <input class="search" id="seriesSearch" type="search" placeholder="搜索系列名称或面料，如：羊绒、衬衫" aria-label="搜索精品系列">
+      </div>
+      <p class="result-count" id="resultCount">共 8 个系列，点击标签或输入关键词筛选。</p>
+
+      <div class="grid g3" id="seriesGrid">
+        <article class="card" data-tag="针织 通勤" data-name="云绒针织 通勤 羊绒">
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80" alt="青草一一精品云绒针织开衫，浅灰绿色羊绒混纺面料特写" loading="lazy">
+          <h3>云绒针织系列</h3>
+          <p>以细支羊绒混纺为主料，纱线经过预缩处理，洗后不易走形。开衫与圆领打底两版型互为呼应，适合办公室空调房与早晚温差较大的春秋季。</p>
+          <span class="tag">针织</span><span class="tag">通勤</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="128">♡ 喜欢 <b>128</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="外套 通勤" data-name="清风外套 通勤 风衣">
+          <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=80" alt="青草衣衣精品清风通勤外套，模特在街边展示卡其色翻领风衣" loading="lazy">
+          <h3>清风通勤外套</h3>
+          <p>轻量化面料配以热压内衬，重量比同季风衣减轻约三成。肩线做了内移处理，即使内搭羊毛衫也不显臃肿，通勤骑行与地铁换乘都更利落。</p>
+          <span class="tag">外套</span><span class="tag">通勤</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="96">♡ 喜欢 <b>96</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="针织 周末" data-name="草木针织 周末 棉麻">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80" alt="青草一一精品草木针织衫，米白色棉麻混纺针织上衣平铺细节" loading="lazy">
+          <h3>草木针织系列</h3>
+          <p>棉麻混纺带来干爽的贴身触感，织纹疏密交替，透而不薄。落肩剪裁留出活动余量，是周末逛市集、咖啡馆久坐的轻松选择。</p>
+          <span class="tag">针织</span><span class="tag">周末</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="152">♡ 喜欢 <b>152</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="通勤" data-name="晨露衬衫 通勤 衬衫">
+          <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80" alt="青草衣衣精品晨露通勤衬衫，白色高支棉衬衫悬挂展示" loading="lazy">
+          <h3>晨露通勤衬衫</h3>
+          <p>选用高支精梳棉，经纬密度更高，日光下不易透。领座与袖笼之间预留细微松量，配西裤或半身裙都有干净的竖向线条。</p>
+          <span class="tag">通勤</span><span class="tag">衬衫</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="71">♡ 喜欢 <b>71</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="周末 外套" data-name="郊野外套 周末 工装">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80" alt="青草一一精品郊野短外套，军绿色工装风格夹克穿着效果" loading="lazy">
+          <h3>郊野短外套</h3>
+          <p>耐磨斜纹布经过水洗软化，口袋按照实际取放习惯重新定位。下摆收口设计可调节松紧，袖口一卷就能应对不同户外温度。</p>
+          <span class="tag">外套</span><span class="tag">周末</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="84">♡ 喜欢 <b>84</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="通勤" data-name="素履套裙 通勤 套装">
+          <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80" alt="青草衣衣精品素履通勤套装，深灰直筒裤与针织上衣搭配" loading="lazy">
+          <h3>素履通勤套装</h3>
+          <p>上下装同色系配对，省去晨间搭配时间。裤装腰头内含隐藏调节织带，外套内衬全部采用透气里布，长时间穿着不闷。</p>
+          <span class="tag">通勤</span><span class="tag">套装</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="63">♡ 喜欢 <b>63</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="针织 周末" data-name="晨光针织 周末 羊绒">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="青草一一精品晨光针织连衣裙，燕麦色长款针织裙试穿效果" loading="lazy">
+          <h3>晨光针织连衣裙</h3>
+          <p>一体成型的直身轮廓，侧缝略作外移，行走时裙摆有自然的流动感。腰腹处加织密纹，兼顾垂坠与塑形。</p>
+          <span class="tag">针织</span><span class="tag">周末</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="110">♡ 喜欢 <b>110</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="外套 通勤" data-name="雨后雨衣 外套 防水">
+          <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=800&q=80" alt="青草衣衣精品雨后连帽外套，雨天户外穿着展示防水效果" loading="lazy">
+          <h3>雨后连帽外套</h3>
+          <p>表面做哑光防水处理，缝线处压胶封边。帽檐内嵌软支撑条，风雨天不必低头，衣身可折叠收纳进随身包袋。</p>
+          <span class="tag">外套</span><span class="tag">通勤</span>
+          <div class="mini-actions">
+            <button class="mini like" data-count="47">♡ 喜欢 <b>47</b></button>
+            <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的系列，请尝试更换关键词，例如“针织”“通勤”或“羊绒”。</p>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="container">
+      <div class="section-head">
+        <h2>从一块面料开始：青草一一精品的九年打磨</h2>
+        <p>品牌的起点不是设计稿，而是一间只做打样的小工作室。我们花更多时间在面料室里比对克重、捻度与缩水率，因为青草衣衣精品要解决的是衣服穿到第二十次之后还愿不愿意上身的问题。</p>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80" alt="青草一一精品设计工作室，裁缝师正在为青草衣衣精品样衣做手工锁边" loading="lazy">
+        </figure>
+        <div>
+          <h3>我们坚持的三条标准</h3>
+          <p>第一，样衣必须经过至少两位不同身形的试穿者独立反馈；第二，涉及贴肤部位的车缝线一律采用无骨工艺，减少摩擦；第三，每一批次留存小样，方便顾客日后复购时对照色卡。这三条不因季节和成本变化而让步。</p>
+          <ul class="timeline">
+            <li><strong>2016 年</strong>：青草一一精品创立，首个系列只做了三件单品，全部在本地工坊完成。</li>
+            <li><strong>2019 年</strong>：建立自己的色卡体系，青草衣衣精品从 12 个基础色扩展到 60 余种。</li>
+            <li><strong>2022 年</strong>：引入小批量柔性排产，减少库存浪费，畅销款补单周期缩短一半。</li>
+            <li><strong>2026 年</strong>：合作面料工坊增至 28 家，针织与梭织两条线并行，覆盖四季通勤场景。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:2rem">
+        <div class="card">
+          <h3>面料优先</h3>
+          <p>每季上新前先确定面料清单，再讨论款式。克重、手感与洗后状态三项指标不达标的面料不会进入打样环节，这也是青草一一精品坚持的选品顺序。</p>
+        </div>
+        <div class="card">
+          <h3>版型共用</h3>
+          <p>同一身版型会在针织、梭织与外套之间共享基础数据，顾客找到合身的尺码后，跨品类复购的选码成本明显降低。</p>
+        </div>
+        <div class="card">
+          <h3>细节留白</h3>
+          <p>青草衣衣精品避免大面积印花与夸张装饰，把预算放在里布、扣具和缝线上。低调的外观意味着更高的搭配自由度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="container">
+      <div class="section-head">
+        <h2>穿搭笔记：把精品穿进具体的生活</h2>
+        <p>青草一一精品整理了来自门店顾问与老顾客的日常搭配建议。内容围绕真实穿着场景展开，帮助你在衣橱里快速找到可穿出门的组合。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>通勤日的三件套思路</h3>
+          <p>晨露通勤衬衫作为内层，外搭云绒针织开衫，下身配素履直筒裤。三层结构在早晚温差里可逐层增减，进入办公室脱掉开衫也保持完整轮廓。衬衫下摆塞进裤腰时，建议选择略松的腰头，久坐后不留明显勒痕。</p>
+          <div class="mini-actions">
+            <button class="mini like" data-count="58">♡ 喜欢 <b>58</b></button>
+            <button class="mini copy" data-text="通勤日的三件套思路 —— 青草一一精品穿搭笔记">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>周末出行的轻装组合</h3>
+          <p>草木针织衫搭配郊野短外套，下装可选深色锥形裤。针织的柔软与外套的挺括形成层次对比，背包肩带压在外套上也不易起皱。出门前把外套袖口向外翻折一圈，露出手腕线条，整体显得更轻快。</p>
+          <div class="mini-actions">
+            <button class="mini like" data-count="73">♡ 喜欢 <b>73</b></button>
+            <button class="mini copy" data-text="周末出行的轻装组合 —— 青草一一精品穿搭笔记">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>梅雨季的防潮穿着</h3>
+          <p>雨后连帽外套内搭一件轻薄针织，湿气重的日子里优先选择含麻或含棉混纺面料，吸湿后干得更快。回家后不要立刻挂进衣柜，先在通风处静置两小时，再与干燥剂一起存放。</p>
+          <div class="mini-actions">
+            <button class="mini like" data-count="41">♡ 喜欢 <b>41</b></button>
+            <button class="mini copy" data-text="梅雨季的防潮穿着 —— 青草一一精品穿搭笔记">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>针织品的洗护节奏</h3>
+          <p>羊绒混纺建议每穿着三次手洗一次，水温控制在三十度以内，平铺阴干，避免悬挂拉长肩线。棉麻针织可以机洗，但需放入洗衣袋并使用轻柔档，晾晒时轻拍整型，恢复织纹松紧。</p>
+          <div class="mini-actions">
+            <button class="mini like" data-count="66">♡ 喜欢 <b>66</b></button>
+            <button class="mini copy" data-text="针织品的洗护节奏 —— 青草一一精品穿搭笔记">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于青草一一精品的尺码、洗护与售后服务，这里汇总了最常被问到的问题。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary class="faq-q">青草一一精品的尺码偏大还是偏小？<span class="sign">+</span></summary>
+        <div class="faq-a">整体版型属于合身偏松，针织与外套的肩线预留了内搭空间。日常穿常规码即可，若习惯叠穿厚款毛衣，建议按胸围选择大一码。每个系列页面都标注了平铺实测数据，可对照自己常穿衣物的尺寸判断。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">青草衣衣精品与主品牌是什么关系？<span class="sign">+</span></summary>
+        <div class="faq-a">青草衣衣精品是青草一一精品旗下的日常场景系列线，共用同一套打版数据与面料标准，区别在于款式更偏向舒适通勤与周末休闲，配色也更柔和。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">收到衣服后不合适可以换货吗？<span class="sign">+</span></summary>
+        <div class="faq-a">未剪标、未洗涤且不影响二次销售的商品，签收后七天内可申请换码或换款。针织类商品建议试穿时保留原包装，避免出现勾丝争议，具体流程可在联系定制渠道咨询。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">如何判断哪种面料适合当季？<span class="sign">+</span></summary>
+        <div class="faq-a">春秋季优先选细支羊绒混纺与高支棉，透气且不易起静电；夏季以棉麻混纺为主，干爽度更好；冬季外套可选择斜纹布或轻量防水面料，重点看里布是否透气。若不确定，可提供所在城市的季节特点，我们会给出搭配建议。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">可以预约线下试穿吗？<span class="sign">+</span></summary>
+        <div class="faq-a">可以。每个合作门店都提供预约试穿服务，提前一天登记即可安排专属顾问，试穿时会准备同款不同尺码，方便一次对比。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>订阅青草一一精品上新通知</h2>
+        <p>每周一次的上新与补货提示，仅在您需要时送达。青草衣衣精品的新季主推与限量色会优先通知订阅者。</p>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入您的邮箱地址" aria-label="填写邮箱地址">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="msg" id="subMsg" role="status"></p>
+      </div>
+
+      <div class="grid g3" style="margin-top:2rem">
+        <div class="card">
+          <h3>预约试穿</h3>
+          <p>登记您所在城市与偏好的尺码，我们会安排就近门店与专属顾问，并预留同款不同码的试穿样衣。</p>
+          <button class="mini open-modal" data-title="预约试穿" data-body="请留下城市、常用尺码与方便的时间段，顾问会在一个工作日内与您确认门店与时段安排。">查看预约说明</button>
+        </div>
+        <div class="card">
+          <h3>企业定制</h3>
+          <p>面向团队通勤或活动场景，青草一一精品支持同色系多款式组合定制，最低起订量三十件，周期约三周。</p>
+          <button class="mini open-modal" data-title="企业定制说明" data-body="定制流程分为需求沟通、面料与颜色确认、样衣制作、批量生产四步。样衣确认后进入排产，可提供两轮修改机会。">查看定制流程</button>
+        </div>
+        <div class="card">
+          <h3>洗护咨询</h3>
+          <p>不同面料的洗护方式差异较大。您可以直接咨询具体款式的洗护建议，我们也会随商品附赠一张对应面料的养护卡。</p>
+          <button class="mini open-modal" data-title="洗护咨询" data-body="羊绒混纺建议手洗低温阴干；棉麻混纺可机洗轻柔档；功能外套建议局部清洁，避免频繁机洗影响表面防水层。">查看洗护建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>青草一一精品</h4>
+        <p style="font-size:.9rem;color:#9fb8b0">青草衣衣精品以面料与版型为出发点，为日常通勤、周末出行与换季叠穿提供稳定可复制的穿着方案。</p>
+      </div>
+      <div>
+        <h4>系列导航</h4>
+        <ul>
+          <li><a href="#series">云绒针织</a></li>
+          <li><a href="#series">清风通勤外套</a></li>
+          <li><a href="#series">晨露通勤衬衫</a></li>
+          <li><a href="#series">素履通勤套装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">尺码与换货</a></li>
+          <li><a href="#story">工艺与面料</a></li>
+          <li><a href="#notes">穿搭与洗护</a></li>
+          <li><a href="#contact">预约试穿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌信息</h4>
+        <ul>
+          <li>原创女装 · 小批量生产</li>
+          <li>合作面料工坊 28 家</li>
+          <li>更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 青草一一精品 · 青草衣衣精品。保留所有权利。</span>
+      <span>把草木的清新，穿进每一天。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">说明</h3>
+    <p id="modalBody"></p>
+    <button class="close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var navList=document.getElementById('navList');
+  burger.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索过滤
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#seriesGrid .card');
+  var search=document.getElementById('seriesSearch');
+  var empty=document.getElementById('emptyTip');
+  var count=document.getElementById('resultCount');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=search.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var name=(card.getAttribute('data-name')||'')+' '+card.textContent.toLowerCase();
+      var tagOk=(currentTag==='all')||tag.indexOf(currentTag)>-1;
+      var kwOk=(kw==='')||(name.indexOf(kw)>-1);
+      var ok=tagOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    count.textContent='共 '+shown+' 个系列显示中'+(currentTag==='all'?'':'（标签：'+currentTag+'）')+(kw?'，关键词："'+search.value.trim()+'"':'')+'。';
+    empty.classList.toggle('show',shown===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // 点赞与收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var on=btn.classList.toggle('on');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      n=n+(on?1:-1);
+      b.textContent=n;
+      btn.innerHTML=(on?'♥':'♡')+' 喜欢 <b>'+n+'</b>';
+      if(on) toast('已加入您的喜欢清单');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已收藏该系列':'已取消收藏');
+    });
+  });
+
+  // 复制链接 Toast
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-text')||'青草一一精品穿搭笔记';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=text;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 弹窗
+  var modalBg=document.getElementById('modalBg');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  document.querySelectorAll('.open-modal').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      modalTitle.textContent=btn.getAttribute('data-title');
+      modalBody.textContent=btn.getAttribute('data-body');
+      modalBg.classList.add('show');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modalBg.classList.remove('show');});
+  modalBg.addEventListener('click',function(e){if(e.target===modalBg){modalBg.classList.remove('show');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){modalBg.classList.remove('show');}});
+
+  // 订阅表单
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=document.getElementById('subEmail').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';subMsg.style.color='#ffe2c9';return;}
+    subMsg.textContent='订阅成功，青草一一精品的新季主推信息将第一时间通知您。';
+    subMsg.style.color='#ffffff';
+    subForm.reset();
+    toast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(document.querySelectorAll('#navList a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(s,i){if(s.offsetTop<=pos){idx=i;}});
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  });
+})();
+</script>
+</body>
+</html>
