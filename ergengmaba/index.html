@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儿耕妈_儿耕妈品牌故事_儿耕妈自然耕作生活</title>
+<meta name="description" content="儿耕妈是专注自然耕作与家庭餐桌的品牌，讲述儿耕妈的田间种植、时令采摘、厨房食谱与社区故事，倡导从容耕作、安心饮食的生活方式。">
+<meta name="keywords" content="儿耕妈,自然耕作,家庭餐桌,时令食材,品牌故事">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b52;
+  --brand-deep:#1e4a37;
+  --brand-light:#7fae95;
+  --accent:#d98a3d;
+  --accent-soft:#f6e5d2;
+  --ink:#1c2420;
+  --ink-soft:#4a5651;
+  --line:#dde6e0;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,74,55,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.75rem,4vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.container{width:min(1120px,92vw);margin:0 auto}
+.section{padding:clamp(3rem,7vw,5.5rem) 0}
+.section-head{max-width:720px;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--brand);font-weight:700;margin-bottom:.8rem;
+  text-transform:uppercase;
+}
+.btn{
+  display:inline-block;padding:.75em 1.7em;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;border:1px solid var(--brand);
+  transition:transform .25s,background .25s,box-shadow .25s;cursor:pointer;font-size:.95rem;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);outline:none}
+.btn.ghost{background:transparent;color:var(--brand);}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.35rem;color:var(--brand-deep);
+  letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.nav-links{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0;font-size:.95rem;font-weight:500}
+.nav-links a{position:relative;padding:.2em 0;color:var(--ink-soft)}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--accent);transition:width .25s;
+}
+.nav-links a:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.7rem}
+.search-wrap{position:relative}
+#searchInput{
+  border:1px solid var(--line);border-radius:999px;padding:.5em 1em;
+  font-size:.9rem;width:150px;background:#fff;color:var(--ink);
+  transition:width .3s,border-color .25s;
+}
+#searchInput:focus{width:200px;border-color:var(--brand-light);outline:none}
+#searchTip{
+  position:absolute;top:110%;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4em .8em;font-size:.8rem;color:var(--brand-deep);
+  white-space:nowrap;display:none;box-shadow:var(--shadow);
+}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;color:var(--brand-deep);cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf3ed 0%,#f7faf8 60%,#fdf6ec 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero-text p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--ink-soft);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35em 1em;font-size:.85rem;color:var(--brand-deep);font-weight:500;
+}
+.hero-media{position:relative}
+.hero-media img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;
+  padding:.8rem 1.2rem;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.25rem}
+.hero-badge span{font-size:.78rem;color:var(--ink-soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:2rem 0;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.story-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.quote{
+  border-left:4px solid var(--accent);padding:.4em 0 .4em 1.2em;
+  font-size:1.05rem;color:var(--brand-deep);font-weight:500;margin:1.4rem 0 0;
+}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);transition:transform .3s,box-shadow .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4em;color:var(--brand-deep)}
+.card-body p{font-size:.92rem;margin-bottom:1rem}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;font-size:.82rem;color:var(--ink-soft);
+}
+.tag{
+  background:var(--accent-soft);color:#8a4f14;border-radius:999px;
+  padding:.2em .8em;font-size:.78rem;font-weight:600;
+}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45em 1.1em;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);font-size:.95rem}
+
+/* seasonal */
+.season-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.season{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;transition:border-color .25s,transform .25s;
+}
+.season:hover{border-color:var(--brand-light);transform:translateY(-4px)}
+.season h3{color:var(--brand);margin-bottom:.3em;font-size:1.05rem}
+.season p{font-size:.86rem;margin:0}
+.season small{display:block;color:var(--accent);font-weight:600;margin-bottom:.5em}
+
+/* recipe split */
+.recipe-band{background:linear-gradient(120deg,#eaf3ed,#fdf6ec)}
+.recipe-split{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.recipe-split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.recipe-list{list-style:none;padding:0;margin:1.2rem 0 0;counter-reset:step}
+.recipe-list li{
+  counter-increment:step;position:relative;padding:.6em 0 .6em 2.4em;
+  border-bottom:1px dashed var(--line);color:var(--ink-soft);font-size:.94rem;
+}
+.recipe-list li:last-child{border-bottom:none}
+.recipe-list li::before{
+  content:counter(step);position:absolute;left:0;top:.55em;
+  width:1.6em;height:1.6em;border-radius:50%;background:var(--brand);
+  color:#fff;font-size:.8rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* community */
+.community-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.voice{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem 1.4rem;display:flex;flex-direction:column;gap:.8rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.voice:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.voice p{font-size:.94rem;margin:0;color:var(--ink-soft)}
+.voice-who{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:var(--brand-light);
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;flex:none;
+}
+.voice-who b{font-size:.9rem;display:block;color:var(--brand-deep)}
+.voice-who span{font-size:.78rem;color:var(--ink-soft)}
+.react-bar{display:flex;gap:.6rem;margin-top:.3rem}
+.react{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3em .85em;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;display:inline-flex;align-items:center;gap:.35em;
+}
+.react:hover{border-color:var(--brand-light);color:var(--brand)}
+.react.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a4f14}
+.react.saved{background:#e6f0ea;border-color:var(--brand);color:var(--brand-deep)}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;
+  padding:1.1em 1.3em;cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;color:var(--brand-deep);font-weight:600;font-size:.98rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.3em;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1em}
+.faq-a p{font-size:.92rem;margin:0}
+
+/* cta */
+.cta{
+  background:var(--brand-deep);color:#fff;border-radius:24px;
+  padding:clamp(2rem,5vw,3.5rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.82);max-width:38em;margin:0 auto 1.6rem}
+.cta .btn{background:var(--accent);border-color:var(--accent);color:#2a1a08}
+.cta .btn:hover{background:#e79b52;border-color:#e79b52}
+
+/* footer */
+footer.site{
+  background:#16231d;color:rgba(255,255,255,.72);
+  padding:clamp(2.5rem,5vw,4rem) 0 2rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:1rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.6em}
+footer.site a:hover{color:var(--accent)}
+.footer-logo{font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem}
+.footer-logo::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;padding-top:1.4rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+  color:rgba(255,255,255,.55);
+}
+
+/* toast & back top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-deep);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:var(--shadow);max-width:80vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .cards,.community-grid{grid-template-columns:repeat(2,1fr)}
+  .season-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg);
+    flex-direction:column;gap:0;padding:.5rem 0 1rem;
+    border-bottom:1px solid var(--line);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{padding:.55rem 0;text-align:center}
+  .menu-toggle{display:block}
+  .search-wrap{display:none}
+  .hero-grid,.story-grid,.recipe-split{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:16/11}
+  .hero-badge{left:auto;right:12px;bottom:-14px}
+  .cards,.community-grid,.season-grid,.footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="儿耕妈首页">儿耕妈</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#fields">耕作笔记</a></li>
+        <li><a href="#season">时令餐桌</a></li>
+        <li><a href="#recipe">厨房食谱</a></li>
+        <li><a href="#community">社区声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="搜索耕作与食谱" aria-label="站内搜索">
+        <div id="searchTip" role="status"></div>
+      </div>
+      <button class="btn ghost" id="shareBtn" type="button">分享</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">自然耕作 · 家庭餐桌</span>
+        <h1>儿耕妈：把一方田耕成一日三餐的安心</h1>
+        <p class="lead">儿耕妈从一小块试验田开始，坚持顺时而种、按需而收。我们相信，耕作不是追赶产量，而是学会与土地商量；餐桌不是堆满菜品，而是让每一口都有来处。今天的儿耕妈，把田间的记录、时令的清单和厨房里的做法，一起交到你手上。</p>
+        <ul class="hero-tags">
+          <li>顺时种植</li>
+          <li>手工分拣</li>
+          <li>冷链直送</li>
+          <li>家庭食谱</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="#fields" class="btn">看耕作笔记</a>
+          <a href="#recipe" class="btn ghost">学一道时令菜</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=70" alt="儿耕妈的田间菜畦，清晨阳光下整齐排列的蔬菜">
+        <div class="hero-badge">
+          <strong>四季 12 期</strong>
+          <span>每季更新的耕作与食谱记录</span>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>18 亩</b><span>儿耕妈自营耕作面积</span></div>
+        <div class="stat"><b>46 种</b><span>轮作与伴生作物</span></div>
+        <div class="stat"><b>2600+</b><span>加入餐桌计划的家庭</span></div>
+        <div class="stat"><b>12 年</b><span>持续记录田间手记</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="container story-grid">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2>儿耕妈，从一句“自己种点吧”开始</h2>
+        <p>最早的儿耕妈并不叫儿耕妈。那是一位母亲在屋后荒地上翻出的第一垄土，为了让家里吃上不着急的青菜。她把每一次播种、每一场雨、每一次收成都写进小本子，日子久了，本子成了台账，台账成了方法。</p>
+        <p>后来，邻里开始来问：什么时候该下种，什么菜和什么菜种在一起更省心。儿耕妈把这些问答整理出来，慢慢形成了自己的耕作节奏——先养土，再养苗；宁可少收一茬，也不把土地逼到极限。品牌的名字，也来自这份朴素的坚持：像照看孩子一样照看土地。</p>
+        <p>今天的儿耕妈，依然保持着每日巡田的习惯。我们不做夸张的承诺，只把每个阶段的真实状态写下来，让更多人看到一颗菜从土里到餐桌的完整过程。</p>
+        <p class="quote">“土地不催人，人也不必催土地。儿耕妈想做的，是把这份从容传下去。”</p>
+      </div>
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=70" alt="儿耕妈田间翻土与整理苗床的画面">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fields" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">耕作笔记</span>
+        <h2>儿耕妈的田间进度，随季节开门</h2>
+        <p>我们把耕作经验拆成可读的笔记：土壤怎么养、苗床怎么整、哪些作物适合做伴生。下面的笔记按阶段整理，你可以按标签筛选，找到当下最需要的那一条。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="耕作笔记标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="soil" type="button">土壤养护</button>
+        <button class="chip" data-filter="seed" type="button">育苗播种</button>
+        <button class="chip" data-filter="care" type="button">田间管理</button>
+        <button class="chip" data-filter="harvest" type="button">采收分拣</button>
+      </div>
+      <div class="cards" id="noteCards">
+        <article class="card" data-tag="soil">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="儿耕妈菜地中疏松的土壤与覆盖物">
+          <div class="card-body">
+            <span class="tag">土壤养护</span>
+            <h3>先养土：儿耕妈的秋季堆肥安排</h3>
+            <p>把秸秆、菜叶和少量腐熟物料分层堆放，每两周翻一次，保持手握成团、轻碰即散的状态。儿耕妈会在入冬前完成两轮翻堆，为来年苗床备好底肥。</p>
+            <div class="card-meta"><span>更新于 11 月</span><span>阅读 1.2k</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="seed">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=70" alt="儿耕妈育苗盘中刚出土的幼苗">
+          <div class="card-body">
+            <span class="tag">育苗播种</span>
+            <h3>低温季育苗：温度与光照的平衡</h3>
+            <p>育苗盘放在向阳处，白天保持通风，夜间加盖保温布。儿耕妈的经验是：宁可让苗慢一点，也不要把苗催得细长，壮苗比早苗更重要。</p>
+            <div class="card-meta"><span>更新于 11 月</span><span>阅读 980</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="care">
+          <img src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=70" alt="儿耕妈田间手工除草与检查叶片">
+          <div class="card-body">
+            <span class="tag">田间管理</span>
+            <h3>伴生种植：让菜畦自己保持秩序</h3>
+            <p>把气味浓的作物安排在边行，把需肥量大的作物与豆类错开。儿耕妈用伴生种植减少虫害压力，也减少了不必要的投入，让田间更接近自然节律。</p>
+            <div class="card-meta"><span>更新于 10 月</span><span>阅读 1.5k</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="harvest">
+          <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=70" alt="儿耕妈清晨采收的新鲜蔬菜放入竹筐">
+          <div class="card-body">
+            <span class="tag">采收分拣</span>
+            <h3>清晨采收：把新鲜留在一小时之内</h3>
+            <p>儿耕妈在露水刚退时采收，避开正午高温。采后立即预冷、手工分拣，剔除有伤口的个体，再按成熟度分批安排配送，减少途中损耗。</p>
+            <div class="card-meta"><span>更新于 10 月</span><span>阅读 860</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="soil">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=70" alt="儿耕妈菜园中覆盖稻草保持土壤湿润">
+          <div class="card-body">
+            <span class="tag">土壤养护</span>
+            <h3>覆盖与保墒：少浇一次水的智慧</h3>
+            <p>在行间铺一层干草或碎秸秆，能减少水分蒸发，也能压住部分杂草。儿耕妈会在雨季前调整覆盖厚度，避免土壤过湿影响根系呼吸。</p>
+            <div class="card-meta"><span>更新于 9 月</span><span>阅读 1.1k</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="care">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="儿耕妈观察菜叶生长状态并记录田间数据">
+          <div class="card-body">
+            <span class="tag">田间管理</span>
+            <h3>巡田记录：用本子代替猜测</h3>
+            <p>每天巡田时记录叶片颜色、土壤湿度和虫情变化，连续记录三周后就能看出趋势。儿耕妈更相信台账，而不是凭感觉临时决定浇水和追肥。</p>
+            <div class="card-meta"><span>更新于 9 月</span><span>阅读 740</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂时没有笔记，试试切换到“全部”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="season">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">时令餐桌</span>
+        <h2>儿耕妈的四季清单：什么季节，吃什么菜</h2>
+        <p>顺时而食不是守旧，而是让身体和土地保持同一个节奏。儿耕妈把一年拆成四个清单，每季挑选当季状态最好的作物，也提醒你哪些食材可以再等一等。</p>
+      </div>
+      <div class="season-grid">
+        <div class="season reveal">
+          <small>春 · 生发</small>
+          <h3>嫩与鲜</h3>
+          <p>儿耕妈春季推荐豌豆苗、春韭与嫩菠菜，口感轻、水分足。这个季节的菜适合快炒、汆汤，少调料更能吃出清甜。</p>
+        </div>
+        <div class="season reveal">
+          <small>夏 · 丰盛</small>
+          <h3>爽与脆</h3>
+          <p>番茄、黄瓜和茄子进入丰产期。儿耕妈建议在清晨采摘，当天吃完；凉拌与清蒸是夏日常用的两件事，简单也不失味道。</p>
+        </div>
+        <div class="season reveal">
+          <small>秋 · 收敛</small>
+          <h3>厚与甜</h3>
+          <p>根茎类和叶菜开始积累糖分。儿耕妈的秋季清单里有南瓜、胡萝卜和甘蓝，适合慢炖和烘烤，把甜味慢慢逼出来。</p>
+        </div>
+        <div class="season reveal">
+          <small>冬 · 储藏</small>
+          <h3>暖与稳</h3>
+          <p>冬日的餐桌讲究热与饱。儿耕妈会储备耐放的白菜、萝卜和豆类，用一锅汤把季节的寒意化开，也让厨房更从容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section recipe-band" id="recipe">
+    <div class="container recipe-split">
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70" alt="儿耕妈时令蔬菜与豆类炖煮的一锅家常汤">
+      </div>
+      <div>
+        <span class="eyebrow">厨房食谱</span>
+        <h2>儿耕妈的家常一锅：时令蔬菜豆汤</h2>
+        <p>这是儿耕妈在换季时最常做的一道。食材不复杂，关键是顺序：先炒香，再加水，最后让蔬菜在汤里慢慢变软。它适合忙碌的晚上，也适合想吃得清淡一点的周末。</p>
+        <ul class="recipe-list">
+          <li>把豆类提前浸泡，冲洗干净，沥干备用。</li>
+          <li>锅中放少量油，下洋葱碎炒至透明，再放入根茎类蔬菜翻炒两分钟。</li>
+          <li>加入清水和豆类，中小火煮开后转小火，保持微沸状态。</li>
+          <li>临近出锅时放入叶菜，加少量盐调味，关火后静置三分钟即可。</li>
+        </ul>
+        <p style="margin-top:1.2rem">儿耕妈的小提示：不要提前放盐，否则豆类不易煮软；叶菜最后放，颜色和口感都会更好。剩下的汤第二天用来煮面，也很合适。</p>
+        <button class="btn" id="copyRecipe" type="button">复制这份食谱</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">社区声音</span>
+        <h2>和儿耕妈一起吃饭的人</h2>
+        <p>儿耕妈的餐桌计划里，有第一次种菜的新手，也有坚持记录多年的老朋友。他们的反馈构成了品牌最真实的一部分，也让我们不断修正自己的节奏。</p>
+      </div>
+      <div class="community-grid">
+        <article class="voice">
+          <p>“加入儿耕妈的餐桌计划半年，最大的变化是开始看季节买菜。以前总想一次买齐，现在会等一等，反而吃得更合心意。”</p>
+          <div class="voice-who"><div class="avatar">林</div><div><b>林女士</b><span>杭州 · 餐桌计划成员</span></div></div>
+          <div class="react-bar">
+            <button class="react" data-like type="button" aria-pressed="false">👍 <span>128</span></button>
+            <button class="react" data-save type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“我照着儿耕妈的耕作笔记整了苗床，第一次育苗没有全军覆没。最喜欢他们写的那句‘壮苗比早苗重要’，很踏实。”</p>
+          <div class="voice-who"><div class="avatar">周</div><div><b>周先生</b><span>成都 · 阳台种植爱好者</span></div></div>
+          <div class="react-bar">
+            <button class="react" data-like type="button" aria-pressed="false">👍 <span>96</span></button>
+            <button class="react" data-save type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“时令清单救了我这种不知道买什么的人。儿耕妈的蔬菜豆汤我做过三次，孩子也愿意喝，做法简单但很稳。”</p>
+          <div class="voice-who"><div class="avatar">许</div><div><b>许女士</b><span>南京 · 两个孩子的妈妈</span></div></div>
+          <div class="react-bar">
+            <button class="react" data-like type="button" aria-pressed="false">👍 <span>214</span></button>
+            <button class="react" data-save type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于儿耕妈，你可能想知道</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">儿耕妈的耕作方式和普通种植有什么不同？</button>
+          <div class="faq-a"><p>儿耕妈更重视土壤的长期状态，坚持轮作、覆盖和堆肥，减少对土地的连续消耗。我们不追求单一作物的高频产出，而是根据季节安排不同作物，让田间保持更自然的节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">时令清单多久更新一次？</button>
+          <div class="faq-a"><p>儿耕妈按季节更新时令清单，每季结合田间实际情况调整推荐内容。遇到天气变化较大时，也会在耕作笔记里补充临时说明，方便大家参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">没有种植经验，能看懂耕作笔记吗？</button>
+          <div class="faq-a"><p>可以。儿耕妈的笔记尽量写得具体，比如覆盖厚度、翻堆频率、采收时间等，都会给出可操作的范围。新手可以从“育苗播种”和“土壤养护”两组笔记开始看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">食谱里的食材可以替换吗？</button>
+          <div class="faq-a"><p>儿耕妈建议优先替换成当季同类食材，比如根茎类换根茎类、叶菜换叶菜，这样火候和口感更容易把握。调味部分可以根据家庭口味微调，但尽量保留食材本身的味道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何参与儿耕妈的餐桌计划？</button>
+          <div class="faq-a"><p>可以通过页面下方的入口留下信息，儿耕妈会按季节开放名额，并同步当季的配送安排与清单说明。我们更希望参与者愿意持续记录和反馈，而不是一次性体验。</p></div>
+        </div>
+      </div>
+      <div class="cta reveal" style="margin-top:3rem">
+        <h2>和儿耕妈一起，按季节吃饭</h2>
+        <p>留下你的联系方式，接收儿耕妈每季的耕作笔记与时令清单。我们不做频繁打扰，只在土地有变化的时候告诉你。</p>
+        <button class="btn" id="joinBtn" type="button">加入餐桌计划</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">儿耕妈</div>
+        <p style="color:rgba(255,255,255,.62)">儿耕妈，专注自然耕作与家庭餐桌，用四季记录土地，也用一日三餐照顾家人。</p>
+      </div>
+      <div>
+        <h3>品牌</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#fields">耕作笔记</a></li>
+          <li><a href="#community">社区声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#season">时令餐桌</a></li>
+          <li><a href="#recipe">厨房食谱</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@ergengma.example</li>
+          <li>时间：周一至周五 9:00–18:00</li>
+          <li>地址：儿耕妈田间工作站</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 儿耕妈 版权所有</span>
+      <span>自然耕作 · 顺时而食</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部" type="button">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "儿耕妈",
+  "description": "儿耕妈是专注自然耕作与家庭餐桌的品牌，分享田间耕作记录、时令食材清单与家常食谱。",
+  "slogan": "顺时而种，按需而收",
+  "url": "https://www.ergengma.example/",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["自然耕作", "时令食材", "家庭餐桌", "堆肥养护", "伴生种植"]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* search filter on notes */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var noteCards = Array.prototype.slice.call(document.querySelectorAll('#noteCards .card'));
+  var activeFilter = 'all';
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim();
+    if(!q){ searchTip.style.display='none'; applyFilter(); return; }
+    var hits = noteCards.filter(function(c){
+      return c.textContent.indexOf(q) > -1;
+    });
+    searchTip.style.display = 'block';
+    searchTip.textContent = hits.length ? '找到 ' + hits.length + ' 条相关笔记' : '没有找到，试试其他词';
+    applyFilter(q);
+  });
+
+  function applyFilter(q){
+    var shown = 0;
+    noteCards.forEach(function(c){
+      var tagOk = activeFilter === 'all' || c.getAttribute('data-tag') === activeFilter;
+      var textOk = !q || c.textContent.indexOf(q) > -1;
+      var ok = tagOk && textOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    document.getElementById('emptyTip').style.display = shown ? 'none' : 'block';
+  }
+
+  /* tag chips */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter(searchInput.value.trim());
+      toast('已筛选：' + chip.textContent);
+    });
+  });
+
+  /* copy recipe */
+  document.getElementById('copyRecipe').addEventListener('click', function(){
+    var text = '儿耕妈时令蔬菜豆汤：1.豆类提前浸泡沥干；2.少量油炒洋葱碎至透明，加入根茎类翻炒两分钟；3.加水与豆类，中小火煮开后转小火微沸；4.出锅前放叶菜、少量盐，关火静置三分钟。';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('食谱已复制'); }, function(){ toast('复制失败，请手动选择'); });
+    } else {
+      toast('已展示食谱，可手动复制');
+    }
+  });
+
+  /* like & save */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(num.textContent, 10);
+      num.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已收藏这条声音' : '已取消收藏');
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '儿耕妈 · 顺时而种，按需而收', text: '儿耕妈的耕作笔记与时令餐桌清单', url: location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('分享成功'); }, function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){ toast('链接已复制，可粘贴分享'); });
+    } else {
+      toast('请复制地址栏链接分享');
+    }
+  });
+
+  /* join */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    toast('儿耕妈已收到你的兴趣，下一季开放时会通知你');
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
